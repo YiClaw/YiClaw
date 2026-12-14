@@ -12,17 +12,24 @@
 
 ---
 
-## 🛠 我在做
+## 🛠 主推项目
+
+| 项目 | 一句话 | 状态 | 技术栈 |
+|---|---|---|---|
+| [cloud-health-check](https://github.com/YiClaw/cloud-health-check) | 云运维文档与离线分析：排障流程、应急预案、容灾演练、健康巡检与成本分析 | v1.0.0 | Python |
+| [cloud-quote-master](https://github.com/YiClaw/cloud-quote-master) | 云资源需求清单 → 报价 Excel（目录价 + 折扣），官方 tccli 实时询价 | v1.0.0 | Python |
+| [nbu-command-kit](https://github.com/YiClaw/nbu-command-kit) | 离线 NetBackup 命令台：177 命令 / 157 状态码 / 84 场景，21 条高危标记，本地检索不连服务器 | v2.1.0 | Python |
+
+三者串成一条线：**采购前询价 → 备份策略 → 运营期体检**。均为 MIT 许可，离线可用、不收凭证、不碰生产资源。
+
+## 🧪 实验项目
 
 | 项目 | 一句话 | 状态 | 技术栈 |
 |---|---|---|---|
 | [GoodBar](https://github.com/YiClaw/macos-goodbar) | Touch Bar / 菜单栏助手：AI 状态、系统监控、可携带布局 | v0.3.6 · 实验预览 | Swift / SwiftUI |
 | [macos-remote](https://github.com/YiClaw/macos-remote) | 开源 SSH 工作台：分屏终端、批量命令、SFTP | v0.2.3 · 预览版 | Electron / React / TypeScript |
-| [cloud-health-check](https://github.com/YiClaw/cloud-health-check) | 云服务健康检查 | v1.0.0 | Python |
-| [cloud-quote-master](https://github.com/YiClaw/cloud-quote-master) | 云资源需求清单 → 报价 Excel（目录价 + 折扣） | v1.0.0 | Python |
-| [nbu-command-kit](https://github.com/YiClaw/nbu-command-kit) | NetBackup 备份策略：需求清单 → 可粘贴的部署命令 | v1.0.0 | Python |
 
-> 以上项目均为 MIT 许可、个人业余作品。macos-goodbar / macos-remote 为实验预览版；macos-remote 目前仅在 macOS x64 验证、未签名，使用前请知悉。
+> 两个 macOS 工具仍在早期预览：macos-remote 未签名、目前仅在 macOS x64 验证；macos-goodbar 标记为模板/实验性。欢迎提 issue，但暂不建议用于生产。
 
 ## 🧭 关注方向
 
