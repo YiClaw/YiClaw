@@ -2,48 +2,49 @@
 
 # YiClaw
 
-**产品经理 × AI 自动化实践者**
+**运维工程师 · 把运维资料做成可离线核对的 AI 技能**
 
-用 AI 把想法做成能用的工具，把做的过程写成能复用的笔记。
-
-广州 · 本地优先（Local-first）爱好者
+NetBackup · 云运维 · Local-first
 
 </div>
 
 ---
 
-## 🛠 主推项目
+## 我在做什么
 
-| 项目 | 一句话 | 状态 | 技术栈 |
-|---|---|---|---|
-| [Cloud Health Check](https://github.com/YiClaw/cloud-health-check) | 云运维文档与离线分析：排障流程、应急预案、容灾演练、健康巡检与成本分析 | v1.0.0 | Python |
-| [NBU Command Kit](https://github.com/YiClaw/nbu-command-kit) | 离线 NetBackup 命令台：177 命令 / 157 状态码 / 84 场景，21 条高危标记，本地检索不连服务器 | v2.1.0 · 已真测 | Python |
-| Linux Ops Kit | Linux 系统日常运维命令台：高频命令速查、风险分级、故障排查路径 | 🚧 筹备中 · 暂无仓库 | 规划中 |
+把运维手册、云账单、报价需求、告警和 SOP，做成 AI 助手可以安全使用的本地技能。它们离线可查、证据可核对、风险有边界，不替人操作生产环境。
 
-主线是**日常运维三件套：云体检 / 备份命令 / 系统运维**——离线可用、不收凭证、不碰生产资源。
+- **离线可用**：数据留在本机，不依赖云端知识库
+- **证据可核对**：结论标明依据，证据不足时明确降级
+- **风险有边界**：高危操作显式标记，变更和删除类动作只给方案
 
-> Linux Ops Kit 已定名、仓库尚未创建（预留 `YiClaw/linux-ops-kit`），开发中会补齐。
+## 核心技能
 
-## 🧪 实验项目
+| 项目 | 解决什么问题 | 形态 |
+|---|---|---|
+| **[NBU Command Kit](https://github.com/YiClaw/nbu-command-kit)** | NetBackup 命令与状态码离线检索：177 条命令、157 个状态码、84 个运维场景，21 条高危命令显式标记 | Python · AI 技能 |
+| **[Cloud Health Check](https://github.com/YiClaw/cloud-health-check)** | 把云账单、资源清单、告警、SOP 和 IaC 变成可核对的巡检、排障、应急、容灾与成本分析文档 | Python · AI 技能 |
+| **[Cloud Quote Master](https://github.com/YiClaw/cloud-quote-master)** | 把腾讯云资源需求变成带目录价和折扣价的 Excel 报价表，价格来自官方接口实时询价 | Python · AI 技能 |
 
-| 项目 | 一句话 | 状态 | 技术栈 |
-|---|---|---|---|
-| [cloud-quote-master](https://github.com/YiClaw/cloud-quote-master) | 云资源需求清单 → 报价 Excel（目录价 + 折扣），官方 tccli 实时询价 | v1.0.0 | Python |
-| [GoodBar](https://github.com/YiClaw/macos-goodbar) | Touch Bar / 菜单栏助手：AI 状态、系统监控、可携带布局 | v0.3.6 · 实验预览 | Swift / SwiftUI |
-| [macos-remote](https://github.com/YiClaw/macos-remote) | 开源 SSH 工作台：分屏终端、批量命令、SFTP | v0.2.3 · 预览版 | Electron / React / TypeScript |
+采购前用 **Cloud Quote Master**，运营期用 **Cloud Health Check**，专项排障用 **NBU Command Kit**。
 
-> cloud-quote-master 是报价工具、与运维主线弱相关；两个 macOS 工具仍在早期预览：macos-remote 未签名、目前仅在 macOS x64 验证；macos-goodbar 标记为模板/实验性。欢迎提 issue，但预览版暂不建议用于生产。
+## macOS 实验
 
-## 🧭 关注方向
+| 项目 | 一句话 |
+|---|---|
+| **[SSHUltra](https://github.com/YiClaw/macos-remote)** | 开源 SSH 工作台：分屏终端、批量命令和 SFTP。当前为预览版。 |
+| **[GoodBar](https://github.com/YiClaw/macos-goodbar)** | Touch Bar / 菜单栏助手：AI 额度、系统状态和快捷控制。当前为实验预览。 |
 
-- Local-first 工具：数据在自己机器上，离线可用
-- AI 工作流：把重复劳动沉淀成可复用 Skill / Agent
-- 运维自动化：云体检、NetBackup / Linux 命令速查、运维文档生成
+## 接下来
 
-## 🤝 联系
+- 把 NetBackup 命令台做成可被真实运维流程反复使用的旗舰项目
+- 补齐核心技能的发布、示例和真实场景验证
+- 根据真实反馈扩展云运维与存储备份技能
 
-- GitHub Issues：项目问题与建议直接提对应仓库
-- 邮箱：见 GitHub Profile（已开启隐私保护）
+## 联系
+
+- 项目问题与建议，请在对应仓库提交 Issue
+- 其他交流，请通过 GitHub 私信联系
 
 ---
 
